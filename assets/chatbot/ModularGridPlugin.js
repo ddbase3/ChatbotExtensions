@@ -415,7 +415,7 @@ function createGridOptions(data, module, options) {
 		},
 		layout: module.createClassicLayout({
 			top: data.search || data.paging ? ['toolbar'] : [],
-			bottom: data.paging ? ['footerInfo', 'footerPaging'] : ['footerInfo']
+			bottom: ['footerInfo']
 		}),
 		columns: data.columns,
 		adapter: new module.ArrayAdapter(data.rows),
@@ -439,6 +439,8 @@ function createGridOptions(data, module, options) {
 				displayMode: 'range'
 			},
 			paging: {
+				zone: 'footerInfo',
+				order: 30,
 				showWhenSinglePage: false
 			}
 		}

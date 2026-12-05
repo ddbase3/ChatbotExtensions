@@ -285,3 +285,8 @@ Before production use, an installation that enables ChatbotExtensions should doc
 ## Settings access control
 
 The Settings tab displays and edits the existing enabled-extension configuration. Its visibility and direct HTML/JSON endpoints require an explicit allow decision from the configured BASE3 `IAuthorizationService` for `chatbotextensionsconfigsettingstab`. No additional authorization database or stored copy of extension selections was introduced. Any configured external resources and user-visible rendered content retain the processing characteristics described above.
+
+
+The ModularGrid zone and footer changes are presentation-only. Embedded grid information and paging contributions share a single layout zone.
+No status model or new action handler is introduced.
+No new network calls, storage, recipients or data retention are introduced.
