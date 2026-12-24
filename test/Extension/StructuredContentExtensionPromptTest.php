@@ -8,10 +8,10 @@
  * The extensions reuse existing Chatbot and runtime service contracts.
  *
  * Developed by Daniel Dahme
- * Licensed under GPL-3.0
+ * Licensed under GPL-3.0-or-later
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  *
- * https://base3.de
+ * https://base3.de/v/chatbotextensions
  * https://github.com/ddbase3/ChatbotExtensions
  **********************************************************************/
 
@@ -84,7 +84,9 @@ final class StructuredContentExtensionPromptTest extends TestCase {
 		$this->assertStringContainsString('Do not include remote URLs, HTML, JavaScript, Markdown', $downloadPrompt);
 	}
 
-	/** @return array<string,array{0:object,1:string}> */
+	/**
+	 * @return array<string,array{0:object,1:string}>
+	 */
 	public static function extensionProvider(): array {
 		$resolver = new StructuredContentPromptAssetResolver();
 

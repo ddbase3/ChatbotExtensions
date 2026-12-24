@@ -8,10 +8,10 @@
  * The extensions reuse existing Chatbot and runtime service contracts.
  *
  * Developed by Daniel Dahme
- * Licensed under GPL-3.0
+ * Licensed under GPL-3.0-or-later
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  *
- * https://base3.de
+ * https://base3.de/v/chatbotextensions
  * https://github.com/ddbase3/ChatbotExtensions
  **********************************************************************/
 
@@ -109,7 +109,9 @@ final class ResponseExtensionContractsTest extends TestCase {
 		$this->assertSame([], (new \ReflectionClass(CodeFormattingExtension::class))->getMethods());
 	}
 
-	/** @return array<string,array{class-string,string,string,string,int}> */
+	/**
+	 * @return array<string,array{class-string,string,string,string,int}>
+	 */
 	public static function extensionProvider(): array {
 		return [
 			'formulae' => [MathJaxExtension::class, 'mathjax', 'MathJaxPlugin', 'MathJaxPlugin', 100],

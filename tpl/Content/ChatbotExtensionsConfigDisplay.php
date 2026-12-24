@@ -1,5 +1,21 @@
 <?php
-	$e = static fn(mixed $value): string => htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+
+/***********************************************************************
+ * This file is part of ChatbotExtensions for BASE3 Framework.
+ *
+ * ChatbotExtensions provides optional response renderers for BASE3.
+ * It extends the modular Chatbot client with additional output formats.
+ * The extensions reuse existing Chatbot and runtime service contracts.
+ *
+ * Developed by Daniel Dahme
+ * Licensed under GPL-3.0-or-later
+ * https://www.gnu.org/licenses/gpl-3.0.en.html
+ *
+ * https://base3.de/v/chatbotextensions
+ * https://github.com/ddbase3/ChatbotExtensions
+ **********************************************************************/
+
+$e = static fn(mixed $value): string => htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 	$extensions = is_array($this->_['extensions'] ?? null) ? $this->_['extensions'] : [];
 	$messages = is_array($this->_['messages'] ?? null) ? $this->_['messages'] : [];
 	$formId = (string)($this->_['formId'] ?? 'base3_chatbot_extensions_config');

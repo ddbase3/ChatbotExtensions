@@ -8,10 +8,10 @@
  * The extensions reuse existing Chatbot and runtime service contracts.
  *
  * Developed by Daniel Dahme
- * Licensed under GPL-3.0
+ * Licensed under GPL-3.0-or-later
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  *
- * https://base3.de
+ * https://base3.de/v/chatbotextensions
  * https://github.com/ddbase3/ChatbotExtensions
  **********************************************************************/
 
